@@ -1,8 +1,5 @@
 Shoppie - Man summer collection
 
-This is an eCommerce html template made by codewithsadee
-
-
 
 #---------- HEADER ----------#
 
@@ -142,6 +139,6 @@ Contact Us
 Terms & Conditions
 Privacy Policy
 
-&copy; 2022 codewithsadee, All Rights Reserved
+&copy; 2022 , All Rights Reserved
 
 alt = shape
